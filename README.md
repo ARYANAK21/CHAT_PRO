@@ -1,0 +1,112 @@
+# ChatPro 🌐💬
+
+**AI-Powered Multilingual Chat Application**
+
+ChatPro is a **real-time multilingual chat app** with **AI chatbot support**, built using **ReactJS + Firebase**. Each user can choose their own language, and the app auto-translates messages in both directions — making conversations seamless across different languages.
+
+---
+
+## ✨ Features
+
+* 🌐 **Two-way language translation** – Users chat in their own language, and messages are auto-translated for the other person.
+* 🎙️ **Voice-to-text translation** – Speak naturally, and let ChatPro handle the rest.
+* 🤖 **AI chatbot** – Assists with translations, answers queries, and maintains conversation flow.
+* 🖼️ **Media sharing** – Send and view images in chat.
+* 🔒 **Secure messaging** – Built on Firebase for authentication & real-time updates.
+* 🌙 **Dark mode toggle** – Modern, user-friendly UI with light/dark themes.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend**: ReactJS, Vite, TailwindCSS
+* **Backend & Auth**: Firebase Authentication, Firestore Database
+* **AI & Translation**: Integrated chatbot + translation API
+* **Hosting**: Firebase Hosting / Vercel
+
+---
+
+## 🗂️ Project Structure
+
+```
+├── public/         # Static assets (logos, images, icons)
+├── src/
+│   ├── components/ # UI components (Chat, Sidebar, Messages, etc.)
+│   ├── context/    # Global contexts (Auth, Chat, Language)
+│   ├── pages/      # Page components (Home, Login, Register)
+│   ├── hooks/      # Custom hooks (e.g. window width listener)
+│   ├── lib/        # Utility functions
+│   ├── assets/     # Static assets (avatars, JSON animations)
+│   ├── firebase.js # Firebase config & initialization
+│   └── App.jsx     # Main application entry
+```
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repo
+
+```bash
+git clone https://github.com/your-username/chatpro.git
+cd chatpro
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure Firebase
+
+* Create a Firebase project at [Firebase Console](https://console.firebase.google.com/)
+* Enable **Authentication** and **Firestore Database**
+* Add your Firebase config inside `src/firebase.js`:
+
+```js
+import { initializeApp } from "firebase/app";
+import { getAuth } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
+
+const firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_DOMAIN",
+  projectId: "YOUR_PROJECT_ID",
+  storageBucket: "YOUR_BUCKET",
+  messagingSenderId: "YOUR_SENDER_ID",
+  appId: "YOUR_APP_ID",
+};
+
+const app = initializeApp(firebaseConfig);
+export const auth = getAuth(app);
+export const db = getFirestore(app);
+```
+
+### 4. Run locally
+
+```bash
+npm run dev
+```
+
+---
+
+## 📸 Screenshots (Optional)
+
+### LIGHT MODE
+<img width="1920" height="1038" alt="Screenshot (128)" src="https://github.com/user-attachments/assets/409e59b4-7106-4422-9324-52a472df8037" />
+
+### DARK MODE
+<img width="1920" height="1031" alt="Screenshot (127)" src="https://github.com/user-attachments/assets/2cd00ef7-87d9-4a10-87ed-ad6694125e24" />
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to open issues or submit PRs.
+
+---
+
+## 📜 License
+
+MIT License © 2025 \[Your Name]
